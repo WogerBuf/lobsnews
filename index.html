@@ -43,7 +43,7 @@ html{overflow-x:hidden;}body{margin:0;-webkit-text-size-adjust:100%;text-size-ad
 .card{background:var(--paper-2);border:1px solid var(--line);border-radius:4px;padding:20px 20px 16px;display:flex;flex-direction:column;}
 .cthumb{margin:-20px -20px 14px;overflow:hidden;border-radius:4px 4px 0 0;border-bottom:1px solid var(--line);background:var(--paper);line-height:0;}
 .cthumb img{width:100%;height:190px;object-fit:cover;display:block;}
-.grid>.card:first-child .cthumb img{height:340px;}
+.grid>.card:first-child .cthumb{max-width:none;}.grid>.card:first-child .cthumb img{height:340px;}
 .badge.fresh{background:rgba(43,75,120,.14);color:var(--blue);font-weight:600;}
 .newbar{font-size:13px;color:var(--blue);font-weight:500;letter-spacing:.3px;margin:0 0 16px;display:flex;align-items:center;gap:7px;}
 .newbar .dotn{width:7px;height:7px;border-radius:50%;background:var(--blue);display:inline-block;flex-shrink:0;}
